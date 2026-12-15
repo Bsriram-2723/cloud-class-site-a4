@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="CloudClass cloud based classroom management system">
+  <title>CloudClass | Classroom, connected</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-icon">c</span> cloud<span>class</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#classroom">My classroom</a>
+    <a href="#assignments">Assignments</a><a href="#team">Project team</a>
+  </nav>
+  <button class="login-button" id="openLogin">Log in <span>↗</span></button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="eyebrow"><span class="live-dot"></span> YOUR CLASSROOM, IN THE CLOUD</p>
+    <h1>Learning works<br>better <span>together.</span></h1>
+    <p class="hero-desc">A connected space for classes, assignments, announcements, and the people who make learning happen.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="#classroom">Open my classroom <span>→</span></a>
+      <button class="button secondary" id="heroLogin">Student login</button>
+    </div>
+    <div class="hero-caption"><span>✦</span> SIMPLE TO USE. READY TO LEARN.</div>
+  </div>
+  <div class="hero-graphic">
+    <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+    <div class="dashboard-card">
+      <div class="dash-top"><span class="mini-logo">c</span><span>MY CLASSROOM</span><span class="dash-menu">•••</span></div>
+      <div class="dash-welcome">Good morning, learner <span>✦</span></div>
+      <div class="dash-sub">Here’s what’s happening in your class.</div>
+      <div class="dash-schedule">
+        <div><small>NEXT CLASS</small><b>Computer Science</b><span>10:30 AM · Room 204</span></div>
+        <div class="schedule-icon">⌘</div>
+      </div>
+      <div class="dash-progress"><span>Assignment progress</span><b>3 / 4</b><div class="progress-track"><i></i></div></div>
+    </div>
+    <div class="float-chip chip-top">☁ <span>Synced &amp; ready</span></div>
+    <div class="float-chip chip-bottom">✓ <span>One task completed</span></div>
+    <div class="graphic-orbit"></div>
+  </div>
+</section>
+
+<section class="feature-strip">
+  <div><b>01</b><span>Stay organized</span></div>
+  <div><b>02</b><span>Keep up with class</span></div>
+  <div><b>03</b><span>Learn anywhere</span></div>
+  <div class="strip-note">ONE SPACE FOR EVERY SCHOOL DAY <span>↗</span></div>
+</section>
+
+<section id="classroom" class="classroom section-wrap">
+  <div class="section-heading">
+    <div><p class="eyebrow">YOUR LEARNING HUB</p><h2>Welcome to your <em>classroom.</em></h2><p class="section-desc">A quick overview of your classes and today’s updates.</p></div>
+    <span class="term-tag">SEMESTER 2026–27 <i></i></span>
+  </div>
+  <div class="dashboard-grid">
+    <article class="panel class-panel">
+      <div class="panel-heading"><div><p class="eyebrow">MY CLASSES</p><h3>Continue learning</h3></div><span class="panel-icon">▦</span></div>
+      <div id="classList" class="class-list"></div>
+    </article>
+    <article class="panel announcement-panel">
+      <div class="panel-heading"><div><p class="eyebrow">CLASS UPDATES</p><h3>Announcements</h3></div><span class="panel-icon">◉</span></div>
+      <div class="announcement"><span class="announcement-mark">!</span><div><b>Welcome to CloudClass</b><p>Check the assignments section for upcoming tasks. Keep your learning on track!</p><small>CLASS NOTICE · TODAY</small></div></div>
+      <div class="announcement"><span class="announcement-mark green">✦</span><div><b>Study group session</b><p>Join your classmates for a focused study session this week.</p><small>STUDENT COMMUNITY · 1 DAY AGO</small></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="assignments section-wrap" id="assignments">
+  <div class="section-heading">
+    <div><p class="eyebrow">KEEP MOVING FORWARD</p><h2>Your <em>assignments.</em></h2><p class="section-desc">Track a task as complete on this device.</p></div>
+    <span id="taskSummary" class="task-summary"></span>
+  </div>
+  <div id="assignmentList" class="assignment-list"></div>
+</section>
+
+<section class="cta">
+  <div class="cta-icon">☁</div>
+  <div><p class="eyebrow">LEARNING, WHEREVER YOU ARE</p><h2>One classroom.<br><em>More possibilities.</em></h2></div>
+  <p>CloudClass brings the essentials of class management together, so learners can spend more time learning and less time searching.</p>
+  <a href="#classroom" class="cta-link">Explore your classroom <span>→</span></a>
+</section>
+
+<section class="team-section section-wrap" id="team">
+  <p class="eyebrow">THE TEAM BEHIND CLOUDCLASS</p>
+  <h2>Built for learning, <em>by learners.</em></h2>
+  <p class="section-desc">College project team and contributors</p>
+  <div class="team-grid">
+    <article><span>01</span><div class="avatar">K</div><h3>Kavya</h3><small>26K61A4216</small></article>
+    <article><span>02</span><div class="avatar">P</div><h3>Pavan</h3><small>26K61A4217</small></article>
+    <article><span>03</span><div class="avatar">A</div><h3>Akhil</h3><small>26K61A4218</small></article>
+    <article><span>04</span><div class="avatar">B</div><h3>Bhuvanesh</h3><small>26K61A4219</small></article>
+    <article><span>05</span><div class="avatar">A</div><h3>Arthi</h3><small>26K61A4220</small></article>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="brand" href="#home"><span class="brand-icon">c</span> cloud<span>class</span></a>
+  <p>Every classroom, connected.</p><small>CloudClass · Student project 2026</small>
+</footer>
+
+<dialog id="loginDialog">
+  <button id="closeLogin" class="close" aria-label="Close login">×</button>
+  <div class="login-side">
+    <span class="brand brand-white"><span class="brand-icon">c</span> cloud<span>class</span></span>
+    <div><span class="login-cloud">☁</span><h2>Great things<br>happen in class.</h2><p>Your learning space is one sign-in away.</p></div>
+    <small>LEARN TOGETHER · GROW TOGETHER</small>
+  </div>
+  <form id="loginForm">
+    <p class="eyebrow">STUDENT ACCESS</p><h2>Welcome back</h2>
+    <p class="login-hint">Enter your details to open your classroom.</p>
+    <label>Email address<input id="email" type="email" placeholder="student@example.com" required></label>
+    <label>Password<input id="password" type="password" minlength="4" placeholder="At least 4 characters" required></label>
+    <button class="button primary submit-button" type="submit">Log in to CloudClass →</button>
+    <p id="loginMessage" class="login-message">Demo: enter any valid email and 4+ character password.</p>
+  </form>
+</dialog>
+<div id="toast" class="toast" role="status"></div>
+</body>
+</html><!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="CloudClass cloud based classroom management system">
+  <title>CloudClass | Classroom, connected</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-icon">c</span> cloud<span>class</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#classroom">My classroom</a>
+    <a href="#assignments">Assignments</a><a href="#team">Project team</a>
+  </nav>
+  <button class="login-button" id="openLogin">Log in <span>↗</span></button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="eyebrow"><span class="live-dot"></span> YOUR CLASSROOM, IN THE CLOUD</p>
+    <h1>Learning works<br>better <span>together.</span></h1>
+    <p class="hero-desc">A connected space for classes, assignments, announcements, and the people who make learning happen.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="#classroom">Open my classroom <span>→</span></a>
+      <button class="button secondary" id="heroLogin">Student login</button>
+    </div>
+    <div class="hero-caption"><span>✦</span> SIMPLE TO USE. READY TO LEARN.</div>
+  </div>
+  <div class="hero-graphic">
+    <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+    <div class="dashboard-card">
+      <div class="dash-top"><span class="mini-logo">c</span><span>MY CLASSROOM</span><span class="dash-menu">•••</span></div>
+      <div class="dash-welcome">Good morning, learner <span>✦</span></div>
+      <div class="dash-sub">Here’s what’s happening in your class.</div>
+      <div class="dash-schedule">
+        <div><small>NEXT CLASS</small><b>Computer Science</b><span>10:30 AM · Room 204</span></div>
+        <div class="schedule-icon">⌘</div>
+      </div>
+      <div class="dash-progress"><span>Assignment progress</span><b>3 / 4</b><div class="progress-track"><i></i></div></div>
+    </div>
+    <div class="float-chip chip-top">☁ <span>Synced &amp; ready</span></div>
+    <div class="float-chip chip-bottom">✓ <span>One task completed</span></div>
+    <div class="graphic-orbit"></div>
+  </div>
+</section>
+
+<section class="feature-strip">
+  <div><b>01</b><span>Stay organized</span></div>
+  <div><b>02</b><span>Keep up with class</span></div>
+  <div><b>03</b><span>Learn anywhere</span></div>
+  <div class="strip-note">ONE SPACE FOR EVERY SCHOOL DAY <span>↗</span></div>
+</section>
+
+<section id="classroom" class="classroom section-wrap">
+  <div class="section-heading">
+    <div><p class="eyebrow">YOUR LEARNING HUB</p><h2>Welcome to your <em>classroom.</em></h2><p class="section-desc">A quick overview of your classes and today’s updates.</p></div>
+    <span class="term-tag">SEMESTER 2026–27 <i></i></span>
+  </div>
+  <div class="dashboard-grid">
+    <article class="panel class-panel">
+      <div class="panel-heading"><div><p class="eyebrow">MY CLASSES</p><h3>Continue learning</h3></div><span class="panel-icon">▦</span></div>
+      <div id="classList" class="class-list"></div>
+    </article>
+    <article class="panel announcement-panel">
+      <div class="panel-heading"><div><p class="eyebrow">CLASS UPDATES</p><h3>Announcements</h3></div><span class="panel-icon">◉</span></div>
+      <div class="announcement"><span class="announcement-mark">!</span><div><b>Welcome to CloudClass</b><p>Check the assignments section for upcoming tasks. Keep your learning on track!</p><small>CLASS NOTICE · TODAY</small></div></div>
+      <div class="announcement"><span class="announcement-mark green">✦</span><div><b>Study group session</b><p>Join your classmates for a focused study session this week.</p><small>STUDENT COMMUNITY · 1 DAY AGO</small></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="assignments section-wrap" id="assignments">
+  <div class="section-heading">
+    <div><p class="eyebrow">KEEP MOVING FORWARD</p><h2>Your <em>assignments.</em></h2><p class="section-desc">Track a task as complete on this device.</p></div>
+    <span id="taskSummary" class="task-summary"></span>
+  </div>
+  <div id="assignmentList" class="assignment-list"></div>
+</section>
+
+<section class="cta">
+  <div class="cta-icon">☁</div>
+  <div><p class="eyebrow">LEARNING, WHEREVER YOU ARE</p><h2>One classroom.<br><em>More possibilities.</em></h2></div>
+  <p>CloudClass brings the essentials of class management together, so learners can spend more time learning and less time searching.</p>
+  <a href="#classroom" class="cta-link">Explore your classroom <span>→</span></a>
+</section>
+
+<section class="team-section section-wrap" id="team">
+  <p class="eyebrow">THE TEAM BEHIND CLOUDCLASS</p>
+  <h2>Built for learning, <em>by learners.</em></h2>
+  <p class="section-desc">College project team and contributors</p>
+  <div class="team-grid">
+    <article><span>01</span><div class="avatar">K</div><h3>Kavya</h3><small>26K61A4216</small></article>
+    <article><span>02</span><div class="avatar">P</div><h3>Pavan</h3><small>26K61A4217</small></article>
+    <article><span>03</span><div class="avatar">A</div><h3>Akhil</h3><small>26K61A4218</small></article>
+    <article><span>04</span><div class="avatar">B</div><h3>Bhuvanesh</h3><small>26K61A4219</small></article>
+    <article><span>05</span><div class="avatar">A</div><h3>Arthi</h3><small>26K61A4220</small></article>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="brand" href="#home"><span class="brand-icon">c</span> cloud<span>class</span></a>
+  <p>Every classroom, connected.</p><small>CloudClass · Student project 2026</small>
+</footer>
+
+<dialog id="loginDialog">
+  <button id="closeLogin" class="close" aria-label="Close login">×</button>
+  <div class="login-side">
+    <span class="brand brand-white"><span class="brand-icon">c</span> cloud<span>class</span></span>
+    <div><span class="login-cloud">☁</span><h2>Great things<br>happen in class.</h2><p>Your learning space is one sign-in away.</p></div>
+    <small>LEARN TOGETHER · GROW TOGETHER</small>
+  </div>
+  <form id="loginForm">
+    <p class="eyebrow">STUDENT ACCESS</p><h2>Welcome back</h2>
+    <p class="login-hint">Enter your details to open your classroom.</p>
+    <label>Email address<input id="email" type="email" placeholder="student@example.com" required></label>
+    <label>Password<input id="password" type="password" minlength="4" placeholder="At least 4 characters" required></label>
+    <button class="button primary submit-button" type="submit">Log in to CloudClass →</button>
+    <p id="loginMessage" class="login-message">Demo: enter any valid email and 4+ character password.</p>
+  </form>
+</dialog>
+<div id="toast" class="toast" role="status"></div>
+</body>
+</html>
